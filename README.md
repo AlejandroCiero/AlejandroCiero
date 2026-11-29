@@ -4,6 +4,7 @@ Soy de Sevilla y estoy en 1.º de ASIR. Antes hice el Grado Medio de SMR y el Gr
 
 
 Lo que sé hacer:
+
 Montar y reparar ordenadores y portátiles, tanto hardware como software
 Cableado estructurado y montaje de racks de comunicaciones
 Configurar redes: VLANs, ACLs, DHCP, DNS...
